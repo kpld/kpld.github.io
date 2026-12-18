@@ -1,0 +1,25 @@
+title: Li Bo — Streaming Player Engineering
+description: >-
+  Notes on FFmpeg, ijkplayer and Media3 private-protocol streaming players,
+  Android TV / set-top boxes, and desktop C++ — by Li Bo, a software
+  engineer with 20 years of C/C++ experience.
+author: Li Bo
+url: "https://kpld.github.io"
+baseurl: ""
+timezone: Asia/Shanghai
+
+theme: minima
+
+# GitHub Pages bundles minima 2.5, which reads github_username
+# (the minima 3 social_links format would be silently ignored).
+github_username: kpld
+
+header_pages:
+  - about.md
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+markdown: kramdown
+permalink: /:year/:month/:day/:title/
