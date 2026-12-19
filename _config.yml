@@ -64,3 +64,5 @@ search:
   field: post
   content: true
   format: striptags
+marked:
+  smartypants: false
