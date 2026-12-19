@@ -1,0 +1,41 @@
+---
+---
+
+@use 'abstracts/variables' with (
+  $sidebar-width: 240px
+);
+@use 'main{%- if jekyll.environment == 'production' -%}
+  .bundle
+{%- endif -%}
+';
+
+/* NexT-like tweaks: darker body text, clearer sidebar blocks */
+:root {
+  --text-color: #222;
+  --heading-color: #1a1a1a;
+}
+body, .post-content, #post-list .card-text {
+  color: #222;
+}
+#sidebar {
+  border-right: 1px solid var(--border-color);
+  .profile-wrapper {
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 1.25rem;
+  }
+  .site-title {
+    font-size: 1.35rem;
+    line-height: 1.3;
+  }
+  ul {
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 1rem;
+  }
+  .nav-item {
+    border-bottom: 1px solid rgba(128,128,128,.12);
+  }
+  .sidebar-bottom {
+    border-top: 1px solid var(--border-color);
+    padding-top: .75rem;
+  }
+}
