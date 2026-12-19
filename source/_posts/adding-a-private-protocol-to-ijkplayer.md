@@ -133,15 +133,18 @@ on a real device (OnePlus Ace 2 Pro):
 
 - **The native ijkplayer route** (the one in this post): protocol-layer C
   code plus the `h264` demuxer.
+  ([private-protocol-player-demo](https://github.com/kpld/private-protocol-player-demo))
 - **A GSYVideoPlayer port**: moving `kdsp.c` into CarGuo's ijkplayer
   `ffmpeg-5.0` branch (FFmpeg n5.1.10). The change points correspond
   exactly to the four wiring spots above, which shows the approach carries
   across FFmpeg versions.
+  ([kdsp-gsy-demo](https://github.com/kpld/kdsp-gsy-demo))
 - **The Media3 route**: a custom `DataSource` plus a custom `Extractor` in
   Java, no FFmpeg involved. When the protocol logic can live entirely at
   the application layer and you don't need codec-level control, this route
   is lighter; when you need deep protocol/codec control or cross-platform
   reuse, take the FFmpeg route.
+  ([kdsp-media3-demo](https://github.com/kpld/kdsp-media3-demo))
 
 For self-testing, a small script simulating the device pushing a stream is
 enough — no need to wait for real hardware to be on your desk.
@@ -166,5 +169,5 @@ start building.
 of private-protocol streaming: if your player can't open a private stream,
 or you want to confirm feasibility cheaply before committing to full
 development, get in touch. Code examples are on
-[GitHub](https://github.com/kpld) — both KDSP implementations, ijkplayer and
-Media3, are open source there.*
+[GitHub](https://github.com/kpld) — all three KDSP implementations
+(ijkplayer, GSYVideoPlayer and Media3) are open source there.*

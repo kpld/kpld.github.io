@@ -10,8 +10,8 @@ embedded host software, and desktop Qt/MFC.
 
 My main track is streaming players for non-standard sources: adding
 private protocols to FFmpeg/ijkplayer and Media3 so a player can open
-streams that stock players can't. Both implementations of my KDSP
-private-protocol player — the ijkplayer one and the Media3 one — are
+streams that stock players can't. All three implementations of my KDSP
+private-protocol player — ijkplayer, GSYVideoPlayer and Media3 — are
 open source on [GitHub](https://github.com/kpld) and were verified on
 real devices before publishing.
 
