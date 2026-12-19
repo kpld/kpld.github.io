@@ -8,6 +8,7 @@ description: >-
   down: UDP-first transport with a short TCP fallback, and a live-buffer
   display bug hiding in TIME_UNSET.
 date: 2026-12-19
+categories: [Streaming, Android TV]
 tags: [flutter, media3, rtsp, android tv, streaming, reconnect]
 ---
 

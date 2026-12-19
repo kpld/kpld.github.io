@@ -1,28 +1,142 @@
+# Chirpy site configuration for kpld.github.io
+# Prepared 2026-12-19. Based on the official chirpy-starter structure.
+
+theme: jekyll-theme-chirpy
+
+lang: en
+timezone: Asia/Shanghai
+
 title: Li Bo — Streaming Player Engineering
+tagline: FFmpeg / ijkplayer / Media3 private-protocol players
 description: >-
   Notes on FFmpeg, ijkplayer and Media3 private-protocol streaming players,
   Android TV / set-top boxes, and desktop C++ — by Li Bo, a software
   engineer with 20 years of C/C++ experience.
-author: Li Bo
+
 url: "https://kpld.github.io"
 baseurl: ""
-timezone: Asia/Shanghai
 
-theme: minima
+github:
+  username: kpld
 
-# Show each post's first paragraph under its title on the home page.
-show_excerpts: true
+social:
+  name: Li Bo
+  email:
+  links:
+    - https://github.com/kpld
 
-# GitHub Pages bundles minima 2.5, which reads github_username
-# (the minima 3 social_links format would be silently ignored).
-github_username: kpld
+webmaster_verifications:
+  google:
+  bing:
 
-header_pages:
-  - about.md
+analytics:
+  google:
+    id:
 
-plugins:
-  - jekyll-feed
-  - jekyll-seo-tag
+pageviews:
+  provider:
 
-markdown: kramdown
-permalink: /:year/:month/:day/:title/
+# Follow the visitor's system preference; sidebar toggle stays available.
+theme_mode:
+
+cdn:
+
+avatar:
+
+social_preview_image:
+
+toc: true
+
+comments:
+  provider:
+
+assets:
+  # CDN assets: no assets/lib git submodule to maintain.
+  self_host:
+    enabled: false
+
+pwa:
+  enabled: true
+  cache:
+    enabled: true
+    deny_paths:
+
+paginate: 10
+
+# ------------ The following options are not recommended to be modified ------------------
+
+kramdown:
+  syntax_highlighter: rouge
+  syntax_highlighter_opts:
+    css_class: highlight
+    span:
+      line_numbers: false
+    block:
+      line_numbers: true
+      start_line: 1
+
+collections:
+  tabs:
+    output: true
+    sort_by: order
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      comments: true
+      toc: true
+      # Keep the minima-era URL shape so the already-published
+      # /2026/12/18/adding-a-private-protocol-to-ijkplayer/ link stays valid.
+      permalink: /:year/:month/:day/:title/
+  - scope:
+      path: _drafts
+    values:
+      comments: false
+  - scope:
+      path: ""
+      type: tabs
+    values:
+      layout: page
+      permalink: /:title/
+  - scope:
+      path: assets/img/favicons
+    values:
+      swcache: true
+  - scope:
+      path: assets/js/dist
+    values:
+      swcache: true
+
+sass:
+  style: compressed
+
+compress_html:
+  clippings: all
+  comments: all
+  endings: all
+  profile: false
+  blanklines: false
+  ignore:
+    envs: [development]
+
+exclude:
+  - "*.gem"
+  - "*.gemspec"
+  - docs
+  - tools
+  - README.md
+  - LICENSE
+  - "*.config.js"
+  - package*.json
+
+jekyll-archives:
+  enabled: [categories, tags]
+  layouts:
+    category: category
+    tag: tag
+  permalinks:
+    tag: /tags/:name/
+    category: /categories/:name/

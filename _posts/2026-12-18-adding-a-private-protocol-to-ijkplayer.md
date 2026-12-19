@@ -7,6 +7,7 @@ description: >-
   the player the protocol: adding a custom FFmpeg URLProtocol to ijkplayer,
   the build wiring, and three pitfalls found on real hardware.
 date: 2026-12-18
+categories: [Streaming, FFmpeg]
 tags: [ffmpeg, ijkplayer, custom protocol, URLProtocol, android, streaming]
 ---
 
