@@ -1,5 +1,4 @@
-_site
-.jekyll-cache
-.jekyll-metadata
-.bundle
-vendor
+node_modules/
+public/
+db.json
+.deploy*/

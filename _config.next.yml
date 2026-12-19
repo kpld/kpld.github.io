@@ -1,0 +1,61 @@
+scheme: Gemini
+darkmode: true
+menu:
+  home: / || fa fa-home
+  about: /about/ || fa fa-user
+  tags: /tags/ || fa fa-tags
+  categories: /categories/ || fa fa-th
+  archives: /archives/ || fa fa-archive
+avatar:
+  url: https://avatars.githubusercontent.com/u/38830?v=4
+  rounded: true
+  rotated: false
+social:
+  GitHub: https://github.com/kpld || fab fa-github
+  Upwork: https://www.upwork.com/freelancers/~0176a0ae7100731865 || fa fa-briefcase
+sidebar:
+  position: left
+  display: post
+  padding: 18
+  offset: 12
+  onmobile: false
+footer:
+  since: 2026
+  icon:
+    name: fa fa-heart
+    animated: false
+    color: "#808080"
+  copyright:
+  powered: true
+  theme:
+    enable: true
+    version: false
+local_search:
+  enable: true
+  trigger: auto
+  top_n_per_article: 1
+  unescape: false
+  preload: false
+toc:
+  enable: true
+  number: true
+  wrap: false
+  expand_all: false
+  max_depth: 6
+codeblock:
+  theme:
+    light: default
+    dark: stackoverflow-dark
+  copy_button:
+    enable: true
+    style:
+back2top:
+  enable: true
+  sidebar: false
+  scrollpercent: false
+reading_progress:
+  enable: false
+bookmark:
+  enable: false
+motion:
+  enable: false

@@ -1,7 +1,8 @@
 ---
-icon: fas fa-info-circle
-order: 4
+title: About
+date: 2026-12-19
 ---
+
 
 I'm Li Bo, a software engineer in Beijing with 20 years of commercial
 C/C++ experience — Android native (NDK/JNI), audio/video communication,

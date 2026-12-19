@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "RTSP Reconnect in a Flutter Player: What Actually Breaks, and What Fixed It"
 description: >-
   RTSP playback is easy to demo and hard to keep alive. Verifying
@@ -16,6 +15,8 @@ RTSP playback is easy to demo and hard to keep alive. A camera reboots, a
 publisher restarts, the server process dies and comes back — and the player
 either recovers on its own or sits on a frozen frame until someone walks over
 and presses buttons. On a TV box, nobody walks over.
+
+<!-- more -->
 
 [StreamProbe](https://github.com/kpld/flutter-stream-probe) is a small
 streaming player and diagnostics tool I built to have public, checkable

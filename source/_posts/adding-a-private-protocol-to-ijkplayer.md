@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "Adding a Private Protocol to ijkplayer: From URLProtocol to Real-Device Playback"
 description: >-
   Industrial devices often stream raw H.264 over a private TCP/UDP protocol
@@ -19,6 +18,8 @@ expensive and slow), or teach the player the protocol. This post is about
 the second route — how I added a private protocol, `kdsp://`, to
 ijkplayer/FFmpeg, from the protocol-layer code to playback on a real device,
 including the pitfalls along the way.
+
+<!-- more -->
 
 ## 1. First, work out what's missing: the protocol, or the decoding?
 
